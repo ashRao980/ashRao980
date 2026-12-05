@@ -37,7 +37,7 @@
 ### ⚽ Pitch Finder App *(in progress)*
 Find soccer pitches near you and organize pickup games.
 
-- **Built with:** C++ • Python • Pybind 11 • SQL
+- **Built with:** Python • Pytest • SQL • PostgreSQL • PostGIS
 - [→ View repo](https://github.com/ashRao980/pitch-finder)
 
 <div align="center">
