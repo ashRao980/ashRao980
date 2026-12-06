@@ -16,19 +16,28 @@
 - 🎯 Looking for: SWE internships
 
 ## Tech Stack
-![C++](https://img.shields.io/badge/C++-166534?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-166534?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-166534?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-166534?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-166534?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-166534?style=flat-square&logo=javascript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-166534?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-166534?style=flat-square&logo=css3&logoColor=white)
+
+**Backend, Data & Frameworks**  
+![FastAPI](https://img.shields.io/badge/FastAPI-166534?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-166534?style=flat-square&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-166534?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-166534?style=flat-square&logo=pandas&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/Anthropic_API-166534?style=flat-square&logo=anthropic&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-166534?style=flat-square&logo=swift&logoColor=white)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-166534?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-166534?style=flat-square&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/Anthropic_API-166534?style=flat-square&logo=anthropic&logoColor=white)
-
-
+**Tools & Testing**  
+![Docker](https://img.shields.io/badge/Docker-166534?style=flat-square&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-166534?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-166534?style=flat-square&logo=git&logoColor=white)
 
 
 
@@ -37,7 +46,7 @@
 ### ⚽ Pitch Finder App *(in progress)*
 Find soccer pitches near you and organize pickup games.
 
-- **Built with:** Python • Pytest • SQL • PostgreSQL • PostGIS
+- **Built with:** Python • Pytest • SQL • PostgreSQL • PostGIS • FastAPI • Docker • Leaflet 
 - [→ View repo](https://github.com/ashRao980/pitch-finder)
 
 <div align="center">
